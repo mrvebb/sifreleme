@@ -1,0 +1,15 @@
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\bin\Debug\net9.0-windows\ClassicalCipherMailApp.exe
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\bin\Debug\net9.0-windows\ClassicalCipherMailApp.deps.json
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\bin\Debug\net9.0-windows\ClassicalCipherMailApp.runtimeconfig.json
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\bin\Debug\net9.0-windows\ClassicalCipherMailApp.dll
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\bin\Debug\net9.0-windows\ClassicalCipherMailApp.pdb
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.AssemblyInfoInputs.cache
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.AssemblyInfo.cs
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.csproj.CoreCompileInputs.cache
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.sourcelink.json
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.dll
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\refint\ClassicalCipherMailApp.dll
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.pdb
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ClassicalCipherMailApp.genruntimeconfig.cache
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\obj\Debug\net9.0-windows\ref\ClassicalCipherMailApp.dll

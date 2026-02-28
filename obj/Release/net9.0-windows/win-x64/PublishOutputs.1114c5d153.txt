@@ -1,0 +1,2 @@
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\publish\ClassicalCipherMailApp.pdb
+C:\Users\hp\ClassicalCipherApp\ClassicalCipherMailApp\publish\ClassicalCipherMailApp.exe
